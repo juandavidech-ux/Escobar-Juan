@@ -1,0 +1,24 @@
+    1  cat El-arriero.txt
+    2  wc -w El arriero.txt
+    3  wc -w El-arriero.txt
+    4  wc -w El-arriero.txt | -o "vaquita'
+
+
+
+
+"
+    5  $ wc -w El-arriero.txt | -o "vaquita"
+    6  git grep -o "vaquita" | wc -1
+    7  wc -w "vaquita" | wc -1
+    8  wc -w El-arriero.txt | wc -w "vaquita"
+    9  wc -w El-arriero.txt 
+   10  wc -w "vaquita" El-arriero.txt
+   11  grep -o "vaquitas" El-arriero.txt | wc -1
+   12  grep -o "vaquitas" El-arriero.txt | wc -w
+   13  history 
+   14  history | tail -n 50 
+   15  git clone https://github.com/juandavidech-ux/Escobar-Juan.git
+   16  cd Escobar-Juan
+   17  cp../50-comandos.log
+   18  history | tail -n 50
+   19  history | tail -n 50 > 50-comandos.log
